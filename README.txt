@@ -1,6 +1,17 @@
 
 # abstract_command
 
+## Ownership and provenance
+
+This repository is owned and maintained internally by Envato under the
+`placeit-envato` organization (contact: mx-engineering@envato.com).
+
+It originated as a copy/fork of the upstream personal project
+`ktlacaelel/abstract_command`. That project has been formally absorbed: this
+repo is the authoritative source of truth, the GitHub fork relationship has
+been severed, and no build, deploy, or CI process syncs from any upstream. See
+the `.github/CODEOWNERS` file for the owning team.
+
 Shell Command Abstraction - Let's you interact with shell commands as if they were objects.
 
 
