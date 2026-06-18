@@ -1,0 +1,9 @@
+# This repository is owned and maintained internally by Envato (placeit-envato).
+# It originated as a copy/fork of the upstream personal project
+# ktlacaelel/abstract_command. The project has been formally absorbed: this
+# repo is the authoritative source of truth, the GitHub fork relationship has
+# been severed, and no build, deploy, or CI process syncs from any upstream.
+#
+# All changes require review from the owning team.
+
+* @placeit-envato/mx-engineering

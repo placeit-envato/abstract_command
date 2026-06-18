@@ -4,9 +4,9 @@ Gem::Specification.new do |s|
   s.date        = '2018-10-22'
   s.summary     = "Shell Command Abstraction"
   s.description = "An Abstraction that lets you interact with commands as if they were objects"
-  s.authors     = ["Kazuyoshi Tlacaelel"]
-  s.email       = 'kazu.dev@gmail.com'
+  s.authors     = ["MX Engineering"]
+  s.email       = 'mx-engineering@envato.com'
   s.files       = ["lib/abstract_command.rb"]
-  s.homepage    = 'http://rubygems.org/gems/abstract_command'
+  s.homepage    = 'https://github.com/placeit-envato/abstract_command'
   s.license     = 'MIT'
 end
